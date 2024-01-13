@@ -2,7 +2,7 @@ Welcome to the pdp11_rl_ekermit wiki!
 
 Usage example via SIMH:
 
-'''
+```
 $ kermit
 C-Kermit 9.0.301 OPEN SOURCE:, 19 Jul 2011, for Linux (64-bit)
  Copyright (C) 1985, 2011,
@@ -63,7 +63,7 @@ $ dd if=rldisk01.img bs=512 count=20460|sha256sum
 20460+0 records out
 10475520 bytes (10 MB, 10 MiB) copied, 0.0445654 s, 235 MB/s
 1c0f586b6984671b23a9d9226f8c1b11812e4e906d13f0193afd2467bddc39da  -
-'''
+```
 Comments:
 The SIMH pdp11 software needs to be v4.0 or newer. (v3.8 has a bug with the clock.)
 
